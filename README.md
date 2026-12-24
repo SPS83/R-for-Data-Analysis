@@ -1,34 +1,35 @@
-# # R for Data Analysis
+# R for Data Analysis
 
-This repository contains my practical work and learning in R programming, developed as part of my **Post Graduate Diploma in Applied Statistics (PGDAS) at the Indian Statistical Institute (ISI), Kolkata**.
+This repository documents my learning, practical exercises, and implementations in R as part of the **Post Graduate Diploma in Applied Statistics (PGDAS) at the Indian Statistical Institute (ISI), Kolkata**.
 
-## Topics
+The primary focus is on statistical computing, data analysis, visualization, simulation, and problem-solving using R.
 
-- R Programming Fundamentals
+## Course Content
+
+### Week 1: Introduction and Basics of R
+- Introduction to R
+- Basic Data Types in R
+- Lists and Data Frames
+
+### Week 2: Basic Data Analysis Using R
+- R Language Fundamentals and the Help System
+- Visualization: Essential Concepts
+- Visualization: Practical Applications
+- Essential Statistical Models
 - Data Manipulation
-- Exploratory Data Analysis (EDA)
-- Descriptive Statistics
-- Probability and Statistical Distributions
-- Statistical Inference
-- Hypothesis Testing
-- Regression Analysis
-- Data Visualisation
 
-## Tools & Technologies
+### Week 3: Problem Solving with R
+- Loop Alternatives and Simulation
+- Lexical Scope and Optimization
+- Efficiency and Robustness Using Simulation
+- Power of Tests Using Simulation
 
+## Tools and Technologies
 - R
 - RStudio
 - Git and GitHub
 
-## Objective
-
-To develop practical skills in statistical computing and data analysis using R, with an emphasis on statistical reasoning, reproducibility and analytical problem-solving.
-
-## Academic Background
-
-**Programme:** PGDAS  
-**Institution:** Indian Statistical Institute (ISI), Kolkata
-
----
-
-*This repository is a work in progress and will be updated as I explore more concepts and practical applications of R.*
+## Objectives
+- Develop a strong foundation in R programming.
+- Apply statistical concepts through computational methods.
+- Explore data manipulation
